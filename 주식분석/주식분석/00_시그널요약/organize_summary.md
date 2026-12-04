@@ -1,5 +1,4 @@
----
----
+
 # Obsidian Vault Auto-Organize Summary
 **Generated**: 2026년 12월 01일 07:37
 
