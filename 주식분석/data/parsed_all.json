@@ -1,403 +1,74 @@
 {
-  "005930": {
-    "code": "005930",
-    "name": "삼성전자",
-    "sector": "반도체_전자",
-    "market": "국내",
-    "basic": {},
-    "company": {
-      "영업이익": "영업이익/매출액(수익)"
-    },
-    "valuation": {
-      "EPS": "31809",
-      "BPS": "92903",
-      "PER": "5.76",
-      "업종PER": "5.89",
-      "PBR": "1.97",
-      "현금배당수익률": "0.91%"
-    },
-    "financial": {},
-    "news": []
-  },
-  "252670": {
-    "code": "252670",
-    "name": "KODEX 200",
-    "sector": "ETF_지수",
-    "market": "국내",
-    "basic": {},
-    "company": {},
-    "valuation": {},
-    "financial": {},
-    "news": []
-  },
-  "453830": {
-    "code": "453830",
-    "name": "TIGER K방산우주",
-    "sector": "ETF_방산우주",
-    "market": "국내",
-    "basic": {},
-    "company": {},
-    "valuation": {},
-    "financial": {},
-    "news": []
-  },
-  "225460": {
-    "code": "225460",
-    "name": "토박스코리아",
-    "sector": "유통_소비재",
-    "market": "국내",
-    "basic": {},
-    "company": {},
-    "valuation": {},
-    "financial": {},
-    "news": []
-  },
-  "011790": {
-    "code": "011790",
-    "name": "SKC",
-    "sector": "화학_소재",
-    "market": "국내",
-    "basic": {},
-    "company": {
-      "영업이익": "영업이익/매출액(수익)"
-    },
-    "valuation": {
-      "EPS": "-20015",
-      "BPS": "32319",
-      "PER": "N/A",
-      "업종PER": "2045.63",
-      "PBR": "2.04",
-      "현금배당수익률": "0.00%"
-    },
-    "financial": {},
-    "news": []
-  },
-  "047040": {
-    "code": "047040",
-    "name": "대우건설",
-    "sector": "건설",
-    "market": "국내",
-    "basic": {},
-    "company": {},
-    "valuation": {},
-    "financial": {},
-    "news": []
-  },
-  "NVDY": {
-    "code": "NVDY",
-    "name": "NVDY",
-    "sector": "ETF_커버드콜",
-    "market": "해외",
-    "basic": {},
-    "company": {},
-    "valuation": {},
-    "financial": {},
-    "news": [
-      {
-        "title": "Nvidia’s Growing Legal Risks Raise a New Concern for Retirees Holding This High-Yield ETF - FinanceBuzz",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83Ynl0MGVmUnJqeU9CREFXS0d6ZnFZQzdWdHIxT2xadFNubHU1aTA0MER3b3VCb1dVWmt6Q0ppMVBEZmdEdjZOb1ZtSy1IYzYtV25EU2hRVmF4Yk4tVnZfcHdlcVBwUjJ1ZTNTX3FfamU?oc=5",
-        "date": "Tue, 17 Nov 2026 10:30:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE83Ynl0MGVmUnJqeU9CREFXS0d6ZnFZQzdWdHIxT2xadFNubHU1aTA0MER3b3VCb1dVWmt6Q0ppMVBEZmdEdjZOb1ZtSy1IYzYtV25EU2hRVmF4Yk4tVnZfcHdlcVBwUjJ1ZTNTX3Ffam"
-      },
-      {
-        "title": "Nvidia’s Growing Legal Risks Raise a New Concern for Retirees Holding This High-Yield ETF - WLNE-TV (ABC6)",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83NmZ5cWkxOEtZRkxrQkNjU1RpMXpjYzdLblpQblkwSTJYUVpwMlhyX1ViVjVBZGlLRjlCdmI2R1pKSGRPazJiSEwtRUZZcE5vQ0d3OUxJU0dOX3R6aU9GNmpZcHZWV3BpWVZCUlF0NmNSenBJVGl3dFJmanZSQQ?oc=5",
-        "date": "Tue, 17 Nov 2026 13:05:17 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE83NmZ5cWkxOEtZRkxrQkNjU1RpMXpjYzdLblpQblkwSTJYUVpwMlhyX1ViVjVBZGlLRjlCdmI2R1pKSGRPazJiSEwtRUZZcE5vQ0d3OUxJU0dOX3R6aU9GNmpZcHZWV3BpWVZCUlF0Nm"
-      },
-      {
-        "title": "NVDY Investors Chose Monthly Income Over 854% Returns; Here’s What That Trade Cost Them - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeWRKWWVDRjJEVEFFbnRuUXdGTllYSThDdnRQdFJiNlk3d1Z2R3RnYll1YzJ1YkJDY0RfaVk2Q0hpc1dKWC1LTW1EOXhKbVJFRkI4Z2g0QkN6Y2NGLVNJdU03OV9jME82XzJxVmxaYVBjeVhNQmJjMDdZVWRvN0NIR3pja0o2TjQzYUNWMVFZZlNMU2VNTExaT3ZUSEgtM21oRzFj?oc=5",
-        "date": "Tue, 07 Jul 2026 07:00:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPeWRKWWVDRjJEVEFFbnRuUXdGTllYSThDdnRQdFJiNlk3d1Z2R3RnYll1YzJ1YkJDY0RfaVk2Q0hpc1dKWC1LTW1EOXhKbVJFRkI4Z2g0QkN6Y2NGLVNJdU03OV9jME82XzJxVmxaYV"
-      },
-      {
-        "title": "NVDY Isn't The Fund It Was - Because Nvidia Isn't The Stock It Was (NYSEARCA:NVDY) - Seeking Alpha",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTXRIOExva3RmOEJoRl9hZDlsbk43YXJUQmlxajNLaWZYVllRVTlZTjJ6S3lYMDZqNHMyeXVPa2NvT25wd2tvZFcwcEtxVkFqaExKODctY0pVTFF0UVVFZUUzazlsLVJCejBtTnJUUl9FV1JUUWNqcXd4WEQwektoTk5EdVJPMWk3RTllZUFMOHV5cnJsbmF3Q1E3c2FvQUZqWTJyOWNJU2plUEdHaUREUmpQNFhvdXRQaVE?oc=5",
-        "date": "Wed, 19 Aug 2026 07:00:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNTXRIOExva3RmOEJoRl9hZDlsbk43YXJUQmlxajNLaWZYVllRVTlZTjJ6S3lYMDZqNHMyeXVPa2NvT25wd2tvZFcwcEtxVkFqaExKODctY0pVTFF0UVVFZUUzazlsLVJCejBtTnJUUl"
-      },
-      {
-        "title": "How (NVDY) Movements Inform Risk Allocation Models - Stock Traders Daily",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWi1mM1lXa0JRWVJVajJ0VHRaanFZMkhVUVN1ZW43MzZIWTBhbkFPSG04dGNFZktraWNfa0pmdmZYa1Z4Vl9SSmdPTktYZmhuTXNlbzk4NGt0UzhTVXRZZy00TVhEQjhybG91czNaeVlZTGN5SDBlSDRIWUEwQUpEcHhFUWdYSEJkeGwwdmxwaUZMd1RNaE5CVGV2bzBEcXR0M0g2WnVsYk0xMTVvenRwRHZkUmhIRmhIb0dWdmNYc0FYRlFINzhB?oc=5",
-        "date": "Sun, 15 Nov 2026 07:36:02 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNWi1mM1lXa0JRWVJVajJ0VHRaanFZMkhVUVN1ZW43MzZIWTBhbkFPSG04dGNFZktraWNfa0pmdmZYa1Z4Vl9SSmdPTktYZmhuTXNlbzk4NGt0UzhTVXRZZy00TVhEQjhybG91czNaeV"
-      },
-      {
-        "title": "NVDY - YieldMax NVDA Option Income Strategy ETF Stock Price and Quote - Finviz",
-        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9kMFhtQ2owdzlxMFVyOUR6TlY2MmFMQlJUYmN2WUN2Z1BwWmFhVHl3M0RyV1Q2UTJnNkhPRi1NaDRnZUE2RXc?oc=5",
-        "date": "Thu, 28 May 2026 09:06:34 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiRkFVX3lxTE9kMFhtQ2owdzlxMFVyOUR6TlY2MmFMQlJUYmN2WUN2Z1BwWmFhVHl3M0RyV1Q2UTJnNkhPRi1NaDRnZUE2RXc?oc=5\" target=\"_blank\">NVDY - YieldMax NVDA Option Inco"
-      },
-      {
-        "title": "Why NVDY Shareholders Miss Half of NVIDIA’s Explosive Moves in Strong Months - 24/7 Wall St.",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ2dINVQxazZKQ0JSV1pMYi1jZXJFdjN5bTNqTUNUUXQxNHNyVFkxUUs3OEVOMXNHNElfMGRybjRyX1YxOGVKcnB1Rm56UEFHNC1hazBZMm0wY1BKeGNOemdfZmNKMnpsYWJvZXNyZDlOVVBWeFdTTHNrb2Y5YVRjZzlKTWJ2aUV5cFFBVlJwQkkzYjRfX0lqSHAxN1hPQVktZ1RCbldMYjVIaHBsbHZJbnY2bVRUdDdiTGEw?oc=5",
-        "date": "Sat, 30 May 2026 07:00:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ2dINVQxazZKQ0JSV1pMYi1jZXJFdjN5bTNqTUNUUXQxNHNyVFkxUUs3OEVOMXNHNElfMGRybjRyX1YxOGVKcnB1Rm56UEFHNC1hazBZMm0wY1BKeGNOemdfZmNKMnpsYWJvZXNyZD"
-      },
-      {
-        "title": "NVDY Sells NVIDIA’s Best Days Each Month to Fund Its 60 Percent Distribution - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMW9Cd0xUY1NEcE50dFEyakZpbkRwcS1BYzZxWk0zMlBDY3dhUnpPd3BZSE8xX3BrSmtfZEV4Tkh4Sl9HeS1falh3eEdoTDhqTkVkMFlGUGlVMlNOdEdGMmZIZDJTTWYwOHFlQ0hJcnhENTZXRDhRX0JVVXRsVVYzbF84N2EzYTN1Nmlxclk3MXdzdW1MVC1PSg?oc=5",
-        "date": "Wed, 20 May 2026 07:00:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOMW9Cd0xUY1NEcE50dFEyakZpbkRwcS1BYzZxWk0zMlBDY3dhUnpPd3BZSE8xX3BrSmtfZEV4Tkh4Sl9HeS1falh3eEdoTDhqTkVkMFlGUGlVMlNOdEdGMmZIZDJTTWYwOHFlQ0hJcn"
-      },
-      {
-        "title": "NVDY: Nvidia Shares Break To Record Highs, Don't Cede The Upside Now (NYSEARCA:NVDY) - Seeking Alpha",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOazQ5T1RsdlE3T3ZpUllRMjVqTFZEcEFaN0RZcVl6Z3NfNFJHR215QkVSOFBuR2FZTWdYekU3YnlUOE1YbXR4TlZ1NU5tQzF6Z1Q4dlltdmVTU1BRellrT09rOS1TeS1id1hCcmVNX3dqVWY1NTM0Wi1KbUZMQnVDeEdwdGNtcHNZZnI3am1yUW4zQ0VxRHVxdUpSQ2VUS3c2a0dUMG1ReEFjUQ?oc=5",
-        "date": "Sun, 04 Oct 2026 07:00:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOazQ5T1RsdlE3T3ZpUllRMjVqTFZEcEFaN0RZcVl6Z3NfNFJHR215QkVSOFBuR2FZTWdYekU3YnlUOE1YbXR4TlZ1NU5tQzF6Z1Q4dlltdmVTU1BRellrT09rOS1TeS1id1hCcmVNX3"
-      },
-      {
-        "title": "39% Yield from the YieldMax NVDA Option Income Strategy ETF (NVDY): Real or Fake? - 24/7 Wall St.",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNM3JUb2VHZ0F6am5mM1RmZ0xRVHc1UG80WmVKRUMtZ0x4cEszZG5XdXJRZ0lLblVjdGVDb21jQ1ZsanBjbE9OX3g0RUl6R0hGUnNXNXdCTUdIdW9NLXBFclBGaDVLQmVnMUVmZE4wNXFPbFZaeTdMenJaQTYxdGNrMnNQZF9tVTJfeXFXbnJ4anhfTkprTFJ2V3FIUllMVlZTd0FzUWh4Z0Z6ODUwLU1VOTRrdVpRRWQwd3VqYw?oc=5",
-        "date": "Wed, 18 Feb 2026 08:00:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNM3JUb2VHZ0F6am5mM1RmZ0xRVHc1UG80WmVKRUMtZ0x4cEszZG5XdXJRZ0lLblVjdGVDb21jQ1ZsanBjbE9OX3g0RUl6R0hGUnNXNXdCTUdIdW9NLXBFclBGaDVLQmVnMUVmZE4wNX"
-      },
-      {
-        "title": "NVDA Vs. NVDY: Which Nvidia Stock Investor Are You? - Forbes",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSWE3Q3J2dGIycGZmLUdCeWJrWjZjdVRhRXAxUmp3TWFUY0JWX0NfcThJeWpLbVp1RGplVjhpQko0YmtUQi1NWl9MQ3ItVlU3RTNsLVBmbjRLTDJTUW9pdjZBNHdPTG5lU0FCcXNvSDFaUjBjTDRqT2wyLUtlOElVeU1YTzRhX2lHb2w0RFU4R1pDOUJVR0VpeDhrcTE?oc=5",
-        "date": "Tue, 12 Aug 2025 07:00:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOSWE3Q3J2dGIycGZmLUdCeWJrWjZjdVRhRXAxUmp3TWFUY0JWX0NfcThJeWpLbVp1RGplVjhpQko0YmtUQi1NWl9MQ3ItVlU3RTNsLVBmbjRLTDJTUW9pdjZBNHdPTG5lU0FCcXNvSD"
-      },
-      {
-        "title": "The 1.09% Fee Dilemma: Is NVDY Income Worth the Opportunity Cost? - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQ1pXeVJ5WWdWdjJVNmFDVjhsdE9TeENKRS1oLWZHWTBZVXBHM2ZiN1Z0LTcySXJNeXFOTzB2bXR3YVJZYzYxX0FJYlhHcnpJNkdNREtPS1JKeFhzR3BySUNuaEx3eDRkbVhqaFV0QV9rREdQTTVDQkV6SU42dDNxYmFhVW5jeDM1bHhIYW5QNko?oc=5",
-        "date": "Tue, 30 Jun 2026 07:00:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQQ1pXeVJ5WWdWdjJVNmFDVjhsdE9TeENKRS1oLWZHWTBZVXBHM2ZiN1Z0LTcySXJNeXFOTzB2bXR3YVJZYzYxX0FJYlhHcnpJNkdNREtPS1JKeFhzR3BySUNuaEx3eDRkbVhqaFV0QV"
-      },
-      {
-        "title": "NVDY: Why Keeping It Simple By Staying Long Nvidia Shares Makes Sense - Seeking Alpha",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZWhac1hGZUVXcEgxbDlleEhQQ0Z0ZkpSWUQ0SjVEcEJQOUlmNVJDeU1JWmNxZTZRU3hYTDMwMVZXQ010MVA3WERjVmoxcHVOdFdqUGRjNXZqNmsySzlBVGFtRklFRF9hanhzOFFBOTVCc1pSZ0Fka281ejFHb2NIOGNPaS1hcWxoM0Ezam1RMWlUbGRLYmhCTm9Za2ZHNThES2p4eU9jVG5fVXJVQ0E?oc=5",
-        "date": "Mon, 01 Jun 2026 07:00:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNZWhac1hGZUVXcEgxbDlleEhQQ0Z0ZkpSWUQ0SjVEcEJQOUlmNVJDeU1JWmNxZTZRU3hYTDMwMVZXQ010MVA3WERjVmoxcHVOdFdqUGRjNXZqNmsySzlBVGFtRklFRF9hanhzOFFBOT"
-      },
-      {
-        "title": "NVDY Offers 77% Yield on Nvidia Exposure, But You’re Getting Your Own Capital Back - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5FMXBjQkdVbmN6eVVGN3BWTGpRVU56djRiRWF2MzNZbzZUMUNadGEyRExNb0hJNENJZm5mNGhJWnJHZTRWX3l5ODByNHBJVGpnVmxOZi12RjZyWm9OcXFyUFRZY2ZfYjkyclF2eEpNRWdibFU4U1FhUjQwZW56UQ?oc=5",
-        "date": "Mon, 16 Mar 2026 07:00:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE5FMXBjQkdVbmN6eVVGN3BWTGpRVU56djRiRWF2MzNZbzZUMUNadGEyRExNb0hJNENJZm5mNGhJWnJHZTRWX3l5ODByNHBJVGpnVmxOZi12RjZyWm9OcXFyUFRZY2ZfYjkyclF2eEpNRW"
-      },
-      {
-        "title": "Why NVDY Shareholders Miss Half of NVIDIA’s Explosive Moves in Strong Months - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZTV1ZmIxMldVTHVhaG5OV01HNmFDVkZhR3hNRFdfbVFHRUtFWjJLVVpadlhFeWlEM2ZzbXh3dTctMk1JY1d3WDBMbTBGbkJXdG1XaDlzS0hHQjUxX3Bnblc3Q1hYS0NmUTJKTks1RWtzbE9xMUY5VklLSUMtYWxhZlJyT0stTnlva0hzYTdHUjJzd0x3M1BheHFxdk9Ldw?oc=5",
-        "date": "Sat, 30 May 2026 07:00:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPZTV1ZmIxMldVTHVhaG5OV01HNmFDVkZhR3hNRFdfbVFHRUtFWjJLVVpadlhFeWlEM2ZzbXh3dTctMk1JY1d3WDBMbTBGbkJXdG1XaDlzS0hHQjUxX3Bnblc3Q1hYS0NmUTJKTks1RW"
-      }
-    ]
+  "252670.KS": {
+    "close": 105.0,
+    "prev_close": 95.0,
+    "change_pct": 10.526315789473683,
+    "bb_2_upper": 144.4092088705877,
+    "bb_2_lower": 93.19079112941229,
+    "bb_1_lower": 105.99539556470614,
+    "volume": 12958366751
   },
   "NVDA": {
-    "code": "NVDA",
-    "name": "엔비디아",
-    "sector": "반도체_AI",
-    "market": "해외",
-    "basic": {},
-    "company": {},
-    "valuation": {},
-    "financial": {},
-    "news": [
-      {
-        "title": "Nvidia stock extends $2.5 trillion rout as SEC probe reportedly investigates its accounting - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQS25iVW9uNHFsc3lYdkNPRTJyTUhYcWRVbjhOZlR4QUpLZGs4RkE0d1lSLTEtN2x6N0ZxZnlZdE9KaTQxeS1TbWRFaGFpd0hGc0ZKWmF5OEVRdnFDX1NNWFlBTl9rdVRUVFlxSVRIelpPNmluWVdUVElhQzh1NWtjemJaUnlhRnJ2N3Q2dDNVYlhVYWtXbkswbXhYLWdiOHE0V1dkQ2xjNjFsTlpEQ0hzRDBja0RqV0VFX0FZaXdKRVZ2RHdGVUUtS2VzanJrTkhiSVcxeGVCRXNlUUhSVWJ3?oc=5",
-        "date": "Fri, 20 Nov 2026 19:43:37 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxQS25iVW9uNHFsc3lYdkNPRTJyTUhYcWRVbjhOZlR4QUpLZGs4RkE0d1lSLTEtN2x6N0ZxZnlZdE9KaTQxeS1TbWRFaGFpd0hGc0ZKWmF5OEVRdnFDX1NNWFlBTl9rdVRUVFlxSVRIel"
-      },
-      {
-        "title": "'Big Short' Michael Burry says he 'tried to warn' about Nvidia, CoreWeave, Nebius stocks - Business Insider",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMkZVMDlacnZFTUdQWmc0dGpKNUl5UFpTdjBPM1ZXdWFsN1RNazJabnpwYnk3WE9fM3Vrb1dSdFF2QkIwSzZPdGRJaW9TOFhKUzFQZml6UU4zSlAwXy1aMW5VTlZhN1RMdjJsNWdXR2VmSTdpRjh4enRBUHl3Rjc1N0c2UWxiTVVzcTRhWXdLRTFvd1c3M2hqOUJ0Z25WU3BvTndDTQ?oc=5",
-        "date": "Fri, 20 Nov 2026 14:59:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQMkZVMDlacnZFTUdQWmc0dGpKNUl5UFpTdjBPM1ZXdWFsN1RNazJabnpwYnk3WE9fM3Vrb1dSdFF2QkIwSzZPdGRJaW9TOFhKUzFQZml6UU4zSlAwXy1aMW5VTlZhN1RMdjJsNWdXR2"
-      },
-      {
-        "title": "The post earnings slide in Nvidia stock is getting uglier by the day - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYVo0b1dObGhWclp0S0JnV095MjVJVEx3QW1hQ3FIdk9VZ3NNZWt2cHp3YnVqbm9EVFJ1UXFlOG1YRmpNdV9CSEFTQ2Z1b0FfdGpaMFJjNVRxZEl5bDJzQ21oLTM1NnNkdHV2LXRvd3p5UjRnQktpanhIcHFPM3FONTlUZTZOU3lqME9rbEdXNVBlcER0WDZNSUxGOWkxaDhDRXI1YUFfcmFvWjliZDQ4UnhVeTNNVUpyN2Z6RUVMRkM4Q2lTdkJsYjBKajM?oc=5",
-        "date": "Fri, 20 Nov 2026 11:37:48 GMT",
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxQYVo0b1dObGhWclp0S0JnV095MjVJVEx3QW1hQ3FIdk9VZ3NNZWt2cHp3YnVqbm9EVFJ1UXFlOG1YRmpNdV9CSEFTQ2Z1b0FfdGpaMFJjNVRxZEl5bDJzQ21oLTM1NnNkdH"
-      },
-      {
-        "title": "Cisco Fell 89%. Is Nvidia Stock Next? - Trefis",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWU9aNWxUVUlhNjNRM25ZQ3NaSWx2UWo4NVZ2Smcwanl2aFhzT2hpTk9iQnAwUjRxcEZDdFUwaWtadm1STHFLTzVyNUktbmhKbERIWlJBM2lGQXNrMWl5NjdnenY1bWxhOHNCTHJwTDZvU09QenNZMWRGMXY2Z21ha0dJVmZsaUpZZmdILWYtakNhc3padXlUejVQYw?oc=5",
-        "date": "Fri, 20 Nov 2026 08:41:23 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOWU9aNWxUVUlhNjNRM25ZQ3NaSWx2UWo4NVZ2Smcwanl2aFhzT2hpTk9iQnAwUjRxcEZDdFUwaWtadm1STHFLTzVyNUktbmhKbERIWlJBM2lGQXNrMWl5NjdnenY1bWxhOHNCTHJwTD"
-      },
-      {
-        "title": "Nasdaq 100 Ends Worst Week Since 2020, S&P 500 In Correction Territory As AI Rout Sours Sentiment — ANT, NVDA, TTWO, ZS, CRWD In Focus - TradingView",
-        "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNRjJaLW11WnduZjdJQ3NFMnl5Vm9VU01qa3dJa1oyckhTc2NXckRIZ2taNVBHcDZFbFNEQ0tPY3JIVTE5WHE2MUVkZGVKNzU4eFpkLXNJLU5xZC10c1NmTmtiR0RrNU9BVVVjUjI0cWZ3ZG9vUHp3OGJxSzdYR2xOT1ZMemZLUjVjMnhzVVIxaURyZEpoR0RJQzAtU0c3ZTJZZVh5ZE80WUt0RFhhLTlIdWt1WjdLOGVRdDhVNU1xNDVXLXpNMFhMWTd2VGRIYkI1U2RCbGpCdGZOMWxIb25FZkZDb1JreGQzc2FnWjhSWDRxLThHTGkwdm5TRFpLT2x6Ml9EU1RlQ2JaREZDaTZkQ05iUldMajA?oc=5",
-        "date": "Sat, 21 Nov 2026 01:30:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwJBVV95cUxNRjJaLW11WnduZjdJQ3NFMnl5Vm9VU01qa3dJa1oyckhTc2NXckRIZ2taNVBHcDZFbFNEQ0tPY3JIVTE5WHE2MUVkZGVKNzU4eFpkLXNJLU5xZC10c1NmTmtiR0RrNU9BVVVjUjI0cW"
-      },
-      {
-        "title": "Nvidia: Strong Buy Despite A Leadership Crisis (NASDAQ:NVDA) - Seeking Alpha",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMkZSSzdxNmJZUDRDUlVpZlUzQmRZOGtPUGxFeWU5cHJTbVdSNEprVF9iWkZaQ1hwSzdIVXcwWEwzNzhmc3NENi1sMmwzb09jdEkyVFhmb3plZEJMQkpFcUV2azF6UkY5ZmxtdjFxVmU3NjlfQUU5V3FIVjJjV3piM0lEN0d4X2RaOEZqWExjMA?oc=5",
-        "date": "Fri, 20 Nov 2026 19:38:22 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPMkZSSzdxNmJZUDRDUlVpZlUzQmRZOGtPUGxFeWU5cHJTbVdSNEprVF9iWkZaQ1hwSzdIVXcwWEwzNzhmc3NENi1sMmwzb09jdEkyVFhmb3plZEJMQkpFcUV2azF6UkY5ZmxtdjFxVm"
-      },
-      {
-        "title": "Nvidia’s Crisis Has Boosted Competing Stocks - Morningstar",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdnEybGlNblFXb0RWMWF5alZlRjllSEpWOGFPa3NpZGltdjNpVmVMMWZxOVVzSTRYdGVNM3U4NjM3N0tJOWJmZC1MWkRYWmllNHFxT0UxLXkzbHR0S1ZFbklhTjBDYXRDdURsSWRLV3ZLOWViUjRDb2pZNkI1ZGk4dzNQMjRxTEl6VUE1bHRBcmM?oc=5",
-        "date": "Thu, 19 Nov 2026 06:07:18 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNdnEybGlNblFXb0RWMWF5alZlRjllSEpWOGFPa3NpZGltdjNpVmVMMWZxOVVzSTRYdGVNM3U4NjM3N0tJOWJmZC1MWkRYWmllNHFxT0UxLXkzbHR0S1ZFbklhTjBDYXRDdURsSWRLV3"
-      },
-      {
-        "title": "Nvidia Shares Sink to 52-Week Low After Report SEC Is Probing Accounting - Decrypt",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZWY0ZEx3alh5MHBSXzFLb29FTzhwaER6OF9iOW5tem5FRXJUclZma0hjMDctREdfcmxERUd3dGFuZnJxeGxaNXF4eXhKclNCci00aGMwd3RkaDV1MjNGX3dVNVBPR0UwUGdLbF8yaTA2MXg4cURkYk1oeUtxTjJRa1VuQnBqQQ?oc=5",
-        "date": "Fri, 20 Nov 2026 20:36:54 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxNZWY0ZEx3alh5MHBSXzFLb29FTzhwaER6OF9iOW5tem5FRXJUclZma0hjMDctREdfcmxERUd3dGFuZnJxeGxaNXF4eXhKclNCci00aGMwd3RkaDV1MjNGX3dVNVBPR0UwUGdLbF8yaT"
-      },
-      {
-        "title": "Stock market today: Dow and S&P 500 enter correction, Nasdaq sinks 5% to erase 2026 gains as AI trade melts down - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLUExMEVRMDV4d0UzTmhxMENqY1ZOWFlrUDdIX2pDVFNfdWxIb3lLUUthalFJQ3lGUG4wS05CeldYdTZ1ZEVrWkd4YmoyWmpnVTlXN2tad3UzeTV0WDVPRThQMklDQ3pXOE55d2NTWldWQ0dYWW9aWDVFV3JHbzhxWU1fUHM4THBTdWF6b3JjeHZZT3ppNk8xUW5tend0SFZBelV0LWxoNk5RWTJBUzNEVHdHVEFFWHF6a2VQLVdMVUg0Q0Ez?oc=5",
-        "date": "Fri, 20 Nov 2026 21:58:03 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPLUExMEVRMDV4d0UzTmhxMENqY1ZOWFlrUDdIX2pDVFNfdWxIb3lLUUthalFJQ3lGUG4wS05CeldYdTZ1ZEVrWkd4YmoyWmpnVTlXN2tad3UzeTV0WDVPRThQMklDQ3pXOE55d2NTWl"
-      },
-      {
-        "title": "NVIDIA (NASDAQ:NVDA) Stock Price Down 14% - Time to Sell? - MarketBeat",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUDRMb2h4WThqUU9OODJZcDZ4X3pGYkV4Qm9XUzZiN1VKdDJmV0swV0FnTnp3U1pzWFNoYUVGeWxYOFk5Z1dYZzQ1ekJtaVpjVk9SNk5lSTNNck1VMHZHQm1iVlFGczRRZEpzQVd4TmdCU09SR05BcTZlR0oyQ05YSHY4UUJOT2hqOTQxODJ0cTNudVhuODdVODZKMEM0YnB0SkFhWkV4MTFPZHlGOC1xSw?oc=5",
-        "date": "Fri, 20 Nov 2026 22:24:33 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQUDRMb2h4WThqUU9OODJZcDZ4X3pGYkV4Qm9XUzZiN1VKdDJmV0swV0FnTnp3U1pzWFNoYUVGeWxYOFk5Z1dYZzQ1ekJtaVpjVk9SNk5lSTNNck1VMHZHQm1iVlFGczRRZEpzQVd4Tm"
-      },
-      {
-        "title": "Here's Why Nvidia Stock Crashed on Friday - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbW1CMk1XTHhHT0lSUXppY2dQTk5mQjIya210cVc5T0hHcWpnamxVT0YycF9EZU9YeEZ4bG0yQWZxVXhsbDlVMVI3ekZCY01LR0JKeW5qNnQ4dFJURl9jS09HVFRnYkRsaVdWaHBIcWlUS3dnRGlYMWJsTmNxMWgxMUNlUjNGbUVIU0NBNm5sRHZGSTFjVTYyaGllZw?oc=5",
-        "date": "Sat, 21 Nov 2026 01:45:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNbW1CMk1XTHhHT0lSUXppY2dQTk5mQjIya210cVc5T0hHcWpnamxVT0YycF9EZU9YeEZ4bG0yQWZxVXhsbDlVMVI3ekZCY01LR0JKeW5qNnQ4dFJURl9jS09HVFRnYkRsaVdWaHBIcW"
-      },
-      {
-        "title": "EXCLUSIVE: Nvidia's accounting is a focus of US SEC investigation, sources say - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMzlPdFVTT2cyVkhmMFVKNWZ1MnpNT0NLcURnblg4THMwUWNuYTRBLWUxU0ZSSUR5bk1zNnBmVlhIUjByNkN6TzVBNC1uaXQxM0dwY2FkMzZQdm00a0xyMXo3NFNpSUNPdERZWU82aGZLa0lNZHpMOXVnVDBVQW9lMmNrWEVRczVYS1Racm1NNlNERDBJeTFJRG1pZVRfTC1LTy1pNjhpVzRaeGRrY25kSzQ1aDNUUQ?oc=5",
-        "date": "Fri, 20 Nov 2026 21:37:28 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPMzlPdFVTT2cyVkhmMFVKNWZ1MnpNT0NLcURnblg4THMwUWNuYTRBLWUxU0ZSSUR5bk1zNnBmVlhIUjByNkN6TzVBNC1uaXQxM0dwY2FkMzZQdm00a0xyMXo3NFNpSUNPdERZWU82aG"
-      },
-      {
-        "title": "Nvidia’s Stock Slide Deepens After Report of SEC Accounting Probe - Barron's",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5INVNuU2E4Z3Bsa0FYa0RqbHNYM3ZlS1lZV3BlODA2Q2F2ejlxMllHQnl2YzhmMm5IeW5RdU9tUzhGUUdlVTJtMUozbkJYZGZOMFpnMmRaWWxpRDY0OVF3a1JiTVBrZmNWMkJsTVotRERzWUZvQVNV?oc=5",
-        "date": "Fri, 20 Nov 2026 21:43:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE5INVNuU2E4Z3Bsa0FYa0RqbHNYM3ZlS1lZV3BlODA2Q2F2ejlxMllHQnl2YzhmMm5IeW5RdU9tUzhGUUdlVTJtMUozbkJYZGZOMFpnMmRaWWxpRDY0OVF3a1JiTVBrZmNWMkJsTVotRE"
-      },
-      {
-        "title": "Here's Why Nvidia Stock Crashed on Friday - The Motley Fool",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNVB5QTZMVE0xLWxqbzBTc1lTRVJPanhZcUpYWF8wZlZIODNtWVZheFZKLVZuZ0lObXIycnd4SzhwVWt0Szh5ZkY2UFpEMXFXN3JSQWM5VUJoUVZ6dkRhUEpmY081eFFJeDJTYVFHemRldkkwTzhJMllBZGxTR1RrQjBIc3pMQWd2Q0ZqZkpR?oc=5",
-        "date": "Sat, 21 Nov 2026 01:25:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNNVB5QTZMVE0xLWxqbzBTc1lTRVJPanhZcUpYWF8wZlZIODNtWVZheFZKLVZuZ0lObXIycnd4SzhwVWt0Szh5ZkY2UFpEMXFXN3JSQWM5VUJoUVZ6dkRhUEpmY081eFFJeDJTYVFHem"
-      },
-      {
-        "title": "NVDA Stock Sees Biggest Fall In 22 Months, But Top Analyst Says Nvidia’s AI Boom Isn’t Over Yet — Here Are 5 Reasons Why - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbDBWLTd5T3R4NFVNLWI0Vm9nWEJmd1FHdDdqLUdfWjJJdXBOWFU1d2x1Nk1NUjNCVW5OT1IzY0hLUnRIbkIxZXBsd1pNMV9MQUppQ2twZmRQT2EwT3Q3V0I2dVVLX1EyOEN6cjdSOTJHWmkydGJ6bFpfb2VaN295ekRxWDM3SXhqcVdOZlhoVzlma3VSOERiaA?oc=5",
-        "date": "Sat, 21 Nov 2026 02:48:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQbDBWLTd5T3R4NFVNLWI0Vm9nWEJmd1FHdDdqLUdfWjJJdXBOWFU1d2x1Nk1NUjNCVW5OT1IzY0hLUnRIbkIxZXBsd1pNMV9MQUppQ2twZmRQT2EwT3Q3V0I2dVVLX1EyOEN6cjdSOT"
-      }
-    ]
+    "close": 138.80999755859375,
+    "prev_close": 150.57000732421875,
+    "change_pct": -7.810326886882894,
+    "bb_2_upper": 184.40571761560378,
+    "bb_2_lower": 129.321361394406,
+    "bb_1_lower": 143.09245044970544,
+    "volume": 341870600
+  },
+  "AAPL": {
+    "close": 345.8699951171875,
+    "prev_close": 346.8500061035156,
+    "change_pct": -0.2825460484598192,
+    "bb_2_upper": 359.9728667684189,
+    "bb_2_lower": 342.2600494913467,
+    "bb_1_lower": 346.68825381061475,
+    "volume": 34364000
+  },
+  "011790.KS": {
+    "close": 70700.0,
+    "prev_close": 75900.0,
+    "change_pct": -6.851119894598155,
+    "bb_2_upper": 78148.66028704718,
+    "bb_2_lower": 61521.33971295282,
+    "bb_1_lower": 65678.16985647641,
+    "volume": 170796
+  },
+  "NVDY": {
+    "close": 7.559999942779541,
+    "prev_close": 8.100000381469727,
+    "change_pct": -6.66667176862779,
+    "bb_2_upper": 9.896314172649456,
+    "bb_2_lower": 7.038690776920247,
+    "bb_1_lower": 7.753096625852549,
+    "volume": 3351600
   },
   "QQQ": {
-    "code": "QQQ",
-    "name": "QQQ",
-    "sector": "ETF_나스닥100",
-    "market": "해외",
-    "basic": {},
-    "company": {},
-    "valuation": {},
-    "financial": {},
-    "news": [
-      {
-        "title": "Invesco QQQ ETF Loses 6% as Chip Stocks Pull the Tech Basket Lower - TipRanks",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOGJVUU11RFk2aXVEM0lDa29SeFZzNUxVak9hZzloVllPWkhIUkJxOXBBQlowOEhhRTUzRHRTckJnZ2JCTkcwamFNWHl5dENkNTZIclNSaTlmUElxV0JmaFFJNHFPWnlaR1M0WFF3LWI1djBGUGJINEZfZUJaaDFRTml1NHFIMl9nRXlTZTN6RG1YRjBMb3UwRVJFTQ?oc=5",
-        "date": "Fri, 20 Nov 2026 22:55:07 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPOGJVUU11RFk2aXVEM0lDa29SeFZzNUxVak9hZzloVllPWkhIUkJxOXBBQlowOEhhRTUzRHRTckJnZ2JCTkcwamFNWHl5dENkNTZIclNSaTlmUElxV0JmaFFJNHFPWnlaR1M0WFF3LW"
-      },
-      {
-        "title": "Invesco QQQ Is 14% Below Its October Record. Here's Where I Think It Will Be in 2030. - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORWxpOThLS3F5ai0wN2lZallkNUtYTmR1ZHJVUFRJZjJXTWdfZmpqYTBleENIMHRRY053TnhPaWV2RzRMOXZkVTRWcUIteWhoRjBtX2FnZTl5bWVNTHRSbW4waTdoVk1uU204VnUwV1FqeS1CWEZxamx0ZUV5RWJHNWJpdTBTM3dZRmpkazNPNnZYQWphUUdkUQ?oc=5",
-        "date": "Wed, 18 Nov 2026 22:43:01 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxORWxpOThLS3F5ai0wN2lZallkNUtYTmR1ZHJVUFRJZjJXTWdfZmpqYTBleENIMHRRY053TnhPaWV2RzRMOXZkVTRWcUIteWhoRjBtX2FnZTl5bWVNTHRSbW4waTdoVk1uU204VnUwV1"
-      },
-      {
-        "title": "The November Correction Is Not Over (SP500) - Seeking Alpha",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1nSkVhdE8yNHZHWk1lWXJ4ZzJJTkZtWHpPODcxSko4SXJ4YlJiVVRraWoxbTNwTkx2RUZ4NXUzQ1NYM01FM0ZxR2R2TnV3bzdjN3pMMGZlQnpVcEZoVFZsNk9kNklfMThoRGlEQ1FDMDJTeTdUb21wLXI0Slo?oc=5",
-        "date": "Thu, 19 Nov 2026 15:43:12 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE1nSkVhdE8yNHZHWk1lWXJ4ZzJJTkZtWHpPODcxSko4SXJ4YlJiVVRraWoxbTNwTkx2RUZ4NXUzQ1NYM01FM0ZxR2R2TnV3bzdjN3pMMGZlQnpVcEZoVFZsNk9kNklfMThoRGlEQ1FDMD"
-      },
-      {
-        "title": "Seven in 10 Nasdaq 100 Stocks Are in a Bear Market - Invesco QQQ Trust, Series 1 (NASDAQ:QQQ) - Benzinga",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUEFrUDZvekxrakd0Zy00TEdZN2RIMmJKanBfY1JYTFJDbWtrd1FsLU54eEVfOFUwT2tiSnRhcnFsY1h6dGRSM3paRFpFZV85TzVOLTNDYTU2MVliNjA0TFhWMEtYYTEyZjJaMDFhTmFINzlKODRCbVd0SWd5aHc5SDZ4b21iVTQ3WXkzemJRZWJIUWlOS0RjV2djSFB4TUFnOEJTYWs0amNTTzd1eW1v?oc=5",
-        "date": "Fri, 20 Nov 2026 15:41:59 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQUEFrUDZvekxrakd0Zy00TEdZN2RIMmJKanBfY1JYTFJDbWtrd1FsLU54eEVfOFUwT2tiSnRhcnFsY1h6dGRSM3paRFpFZV85TzVOLTNDYTU2MVliNjA0TFhWMEtYYTEyZjJaMDFhTm"
-      },
-      {
-        "title": "SpaceX Offers a Clue to What Anthropic’s IPO Could Mean for QQQ Holders - 24/7 Wall St.",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSXBtbVJxOEdLenZCVWlLT2hCc0FVWVRaUEk4R0JSR25sd2x0U1hTQTZ5V3JnX3VkRWtzRm8yZnpQNWJOQkMxclhaOS1TREtQb1hzQ0Ytd0hYZERzSkU3cFczTUppYk9wWHAtRmFKRnMzRHdfWkF1Rk50cm02TS1lT3FwclBXZTVZTUR4ZUpIU0ZsS0hQMEpycjRxSnhpT2ZDZk1FUG00QU9Ma2RqdW5UUzhkRHBuNGFjb0E?oc=5",
-        "date": "Thu, 19 Nov 2026 17:27:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPSXBtbVJxOEdLenZCVWlLT2hCc0FVWVRaUEk4R0JSR25sd2x0U1hTQTZ5V3JnX3VkRWtzRm8yZnpQNWJOQkMxclhaOS1TREtQb1hzQ0Ytd0hYZERzSkU3cFczTUppYk9wWHAtRmFKRn"
-      },
-      {
-        "title": "Invesco QQQ (NASDAQ:QQQ) Stock Falls 5.6% - Should You Sell? - MarketBeat",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY0c4M0F1ejRWQ3lxWVlQVHNZRWFJOFp0N0xWMmUwbVozUXExd0llUndFTWwzNkc2WUpoQ196Qm5CYmpvU3NST0JMVTdDb1ZOc016WDJnUEFTZFJ2YXpsMnNUU2hpZG9XYnBFa2xaXzNCeDVyRXJOdnpuVnVwcFhCcnZrajZaY2d3ZHN4cnRNUHNPc2diRXRxVHE0cGE3bXM2elhvdldnOTdocXZyNGE5dnNpbw?oc=5",
-        "date": "Fri, 20 Nov 2026 22:24:24 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNY0c4M0F1ejRWQ3lxWVlQVHNZRWFJOFp0N0xWMmUwbVozUXExd0llUndFTWwzNkc2WUpoQ196Qm5CYmpvU3NST0JMVTdDb1ZOc016WDJnUEFTZFJ2YXpsMnNUU2hpZG9XYnBFa2xaXz"
-      },
-      {
-        "title": "Why is Invesco QQQ Trust sliding today? - Investing.com",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcU9zLWtIT2ZVV05KV1VBTjZmM25hbld6bXFFSnRDZWtIQXdkZDc5VUNpbjQ5b3dsTVBUM3NoMGxtTG82Q2hJZS0tX3RSeDljYXVHUE9YTGVybDNQc0d6V3hEMlprRFI4Zmt2X0paMFRvdnZlODRCLWZEdGNQN1k3MHBrYmpTS01pTldjcHdvNy1sM2NFMTQySXhWRV9wcDM5N0E?oc=5",
-        "date": "Fri, 20 Nov 2026 13:05:44 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQcU9zLWtIT2ZVV05KV1VBTjZmM25hbld6bXFFSnRDZWtIQXdkZDc5VUNpbjQ5b3dsTVBUM3NoMGxtTG82Q2hJZS0tX3RSeDljYXVHUE9YTGVybDNQc0d6V3hEMlprRFI4Zmt2X0paMF"
-      },
-      {
-        "title": "Asia's AI Selloff Spilling Into Gold, Silver, US Tech Stocks—Smart Money Is Buying - Benzinga",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMVc5Vms3ZVpsRHJzRXpUVEdDSGh2ZXc1RmpXTU1DM3Rwb2ppUVRsVGw2LUdONlpkWDVvMnU1ZWxzUm5RM0lfZWpZanlibEwteGttZGlKZTFmNlF3Mm05bHctSTZ0Y3RnWXdOMWxSOU5nR0dxVTBnQXBJNVBHT0EyMERFU1JGUXo4eXBLWHBVWTdFSlROXzVhRHFLZWNlRTU5Tk5wUmhQa1p6UXQ3OWhDeDZsclV6VU80d2FNdEFvMTZBNUl1?oc=5",
-        "date": "Fri, 20 Nov 2026 16:57:51 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPMVc5Vms3ZVpsRHJzRXpUVEdDSGh2ZXc1RmpXTU1DM3Rwb2ppUVRsVGw2LUdONlpkWDVvMnU1ZWxzUm5RM0lfZWpZanlibEwteGttZGlKZTFmNlF3Mm05bHctSTZ0Y3RnWXdOMWxSOU"
-      },
-      {
-        "title": "Monthly Performance Review QQQ - Invesco",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UNnZVQ0VDU19qVEtmUkVGdnVRbVhLYlRGOGVPYm13d01fbE41WUltVDk1WTc3TW5DT1o5U2FkTUVXOG9oRzNYeS1CRFNacVNUVmpQQjNsNXNoeFhTSldNUC04cXBVZVBsZkktM2YwNA?oc=5",
-        "date": "Thu, 19 Nov 2026 08:00:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE9UNnZVQ0VDU19qVEtmUkVGdnVRbVhLYlRGOGVPYm13d01fbE41WUltVDk1WTc3TW5DT1o5U2FkTUVXOG9oRzNYeS1CRFNacVNUVmpQQjNsNXNoeFhTSldNUC04cXBVZVBsZkktM2YwNA"
-      },
-      {
-        "title": "QQQ Nov 2026 705.000 call (QQQ261127C00705000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Mb2JSMUEtZy0wQ254TmQtSmFkNHladms3MTNNblV2Qk5tNU5RdTgzT3JTcl9xNEFJV1VFNU42N3FOMU9zWEJ1UEVOeUpXOHFhSXY2djhITGg4elYzcDI5TlV6WVk?oc=5",
-        "date": "Sat, 21 Nov 2026 01:39:14 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Mb2JSMUEtZy0wQ254TmQtSmFkNHladms3MTNNblV2Qk5tNU5RdTgzT3JTcl9xNEFJV1VFNU42N3FOMU9zWEJ1UEVOeUpXOHFhSXY2djhITGg4elYzcDI5TlV6WVk?oc=5\" target=\""
-      },
-      {
-        "title": "Invesco QQQ Is 14% Below Its October Record. Here's Where I Think It Will Be in 2030. - The Motley Fool",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaU9Wc1B6SHBlTHhoUXJJdVkxYjZLSmp3dE1PUThPSVB6eWM0bWtmUVJkTkdrbTlUY3E1QWZoNEpuY20zaVdFd1VkZnZuSm1yRHFNRFRnX3AxelJ6LXlmODJUZVh6Qy1yU2lTaE84QUZfbTc0ZnR4S21vWHVpcFFGR3FHbDJ3SG5NNldiTXJ3S1ktNnQxWlFtVkIweThkZVg2Z2pGM041RWVweU56V1h2NDFNTVpWM1JqRkVHYjNyVXhaRTg?oc=5",
-        "date": "Wed, 18 Nov 2026 22:23:01 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaU9Wc1B6SHBlTHhoUXJJdVkxYjZLSmp3dE1PUThPSVB6eWM0bWtmUVJkTkdrbTlUY3E1QWZoNEpuY20zaVdFd1VkZnZuSm1yRHFNRFRnX3AxelJ6LXlmODJUZVh6Qy1yU2lTaE84QU"
-      },
-      {
-        "title": "The 1 Unstoppable ETF I'd Buy Today and Hold for Decades - The Globe and Mail",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSjZHY29vamd0TjFCTDBlOVBQVmhMWDBkY3lyT2J6dTI3MWg3dl9VZjZGYzlWMURsQVlIbkl6OFZKRUVzMU5lRFVQY2xlSExfZ0JxR21OR1RhdDlMOTdMcHpiQjMxVFlsU3Q5SVZRT3ZpWjMwYXRZNllWVEdNaUFmYmY2ZWc2SUZDTjI5QmQ1RFBpZU1hQi03WmZ5ZlhHMkdxOEhsSkVKa0hmakcxZ0xMM0NlQ195VktpbWRMbThmRmtxMENZclZzcThTMDg3ZVJNY0hrMUE5NWdmUQ?oc=5",
-        "date": "Fri, 20 Nov 2026 14:20:55 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSjZHY29vamd0TjFCTDBlOVBQVmhMWDBkY3lyT2J6dTI3MWg3dl9VZjZGYzlWMURsQVlIbkl6OFZKRUVzMU5lRFVQY2xlSExfZ0JxR21OR1RhdDlMOTdMcHpiQjMxVFlsU3Q5SVZRT3"
-      },
-      {
-        "title": "Amazon Beat QQQ, But The Ride Was Much Harder - Trefis",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOGxqajlFaGQ3R1RSNEhLV1hHMmVXWkRtVkZuNllMQXdQYXNpajJGOEMzNnUxMmlqcHlnUG9YcEhmdGFXcjhiQWQybnNYVzJkWFJvdHktc0E3V3ZHRFF0LVdmbWEtQW16R29jTEFnVEg1UXpGNGZka21OMVR5RkM4aFN3SjI2eVE5OEJLRjhqN3kwTUJTYWptODJ1MTZZMkgtQ0dtYVhNZm4?oc=5",
-        "date": "Thu, 19 Nov 2026 08:33:26 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOGxqajlFaGQ3R1RSNEhLV1hHMmVXWkRtVkZuNllMQXdQYXNpajJGOEMzNnUxMmlqcHlnUG9YcEhmdGFXcjhiQWQybnNYVzJkWFJvdHktc0E3V3ZHRFF0LVdmbWEtQW16R29jTEFnVE"
-      },
-      {
-        "title": "QQQ Nov 2026 686.000 call (QQQ261123C00686000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwNlZ4UzRnMjUwSXNqTUwzMVY3ek5teTFreTVCdzRyLUNfRmM5RXJtZ2UtM1BnTlhTT0trT3l1LTRhdk0xVWN5T0VNdFdHTWZ5UC10SHFESXQ3V21vejdubWNhV3A?oc=5",
-        "date": "Sat, 21 Nov 2026 00:40:52 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwNlZ4UzRnMjUwSXNqTUwzMVY3ek5teTFreTVCdzRyLUNfRmM5RXJtZ2UtM1BnTlhTT0trT3l1LTRhdk0xVWN5T0VNdFdHTWZ5UC10SHFESXQ3V21vejdubWNhV3A?oc=5\" target=\""
-      },
-      {
-        "title": "QQQ Rises Premarket With $671 Max Pain Ahead of Expiration | Options Market Statistics - Moomoo",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMEU1Y19fTmljQ1pUUmRyYlRLT0lrNW9ZemxRQWVKU2x2M0hKVUJFbk0xd1FIV2VpMEVZeUNVRlAtYWl4bmRYRy1JVTJrc2RNeldsNnRYaFMxa21lNHp6amJYYVhjeHJjR1NlLUZ5dWlHc3dlbEVGR0d5MFVjX1gtYXdQV3h6VlNXdWw5V0pSSXFsVXNxS2Q4bzQ3MlV0TUxwQXdlNXM4VUI0VU1VY2gzSw?oc=5",
-        "date": "Wed, 18 Nov 2026 10:07:32 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPMEU1Y19fTmljQ1pUUmRyYlRLT0lrNW9ZemxRQWVKU2x2M0hKVUJFbk0xd1FIV2VpMEVZeUNVRlAtYWl4bmRYRy1JVTJrc2RNeldsNnRYaFMxa21lNHp6amJYYVhjeHJjR1NlLUZ5dW"
-      }
-    ]
+    "close": 654.4099731445312,
+    "prev_close": 672.1599731445312,
+    "change_pct": -2.640740405436684,
+    "bb_2_upper": 698.8514941148189,
+    "bb_2_lower": 620.6875012465091,
+    "bb_1_lower": 640.2284994635866,
+    "volume": 53018200
   },
-  "SPY": {
-    "code": "SPY",
-    "name": "SPY",
-    "sector": "ETF_SP500",
-    "market": "해외",
-    "basic": {},
-    "company": {},
-    "valuation": {},
-    "financial": {},
-    "news": []
+  "TQQQ": {
+    "close": 49.38999938964844,
+    "prev_close": 53.66999816894531,
+    "change_pct": -7.974657956618639,
+    "bb_2_upper": 61.79701633500623,
+    "bb_2_lower": 42.21598300886584,
+    "bb_1_lower": 47.11124134040094,
+    "volume": 110508300
+  },
+  "005930.KS": {
+    "close": 188800.0,
+    "prev_close": 201000.0,
+    "change_pct": -6.069651741293533,
+    "bb_2_upper": 212965.0551683478,
+    "bb_2_lower": 169914.9448316522,
+    "bb_1_lower": 180677.47241582608,
+    "volume": 26210588
   }
 }
