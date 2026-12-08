@@ -44,7 +44,7 @@ jobs:
   # 1. Fundamental + Technical Integrated (09:30 KST)
   # ============================================================
   integrated-analysis:
-    if: github.event_name == 'schedule' || inputs.job_type == 'all' || inputs.job_type == 'fundamental'
+    if: github.event.schedule == '30 0 * * *' || inputs.job_type == 'all' || inputs.job_type == 'fundamental'
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
@@ -121,6 +121,7 @@ jobs:
           쌍굴파기 이중 볼린저밴드 백테스트 + 시그널: 삼성전자(005930), NVDA, 우리로(046970), SKC(011790), TIGER K방산&우주(453830)
           통합 리포트 생성 후 Obsidian 주식분석/ 폴더 저장
             " --skill stock-analysis,technical-trading,hermes-stock-pipeline --provider openrouter --model nvidia/nemotron-3.5-lightning:free
+            rc=$?
             if [ $rc -eq 0 ]; then
               echo "NVIDIA fallback succeeded"
             else
@@ -154,7 +155,7 @@ jobs:
   # 2. News/Disclosure Filtering (07:00 KST)
   # ============================================================
   news-filtering:
-    if: github.event_name == 'schedule' || inputs.job_type == 'all' || inputs.job_type == 'news'
+    if: github.event.schedule == '0 22 * * 0-4' || inputs.job_type == 'all' || inputs.job_type == 'news'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -232,7 +233,7 @@ jobs:
   # 3. Skill Hub Monitoring (10:00 KST)
   # ============================================================
   skill-hub-monitoring:
-    if: github.event_name == 'schedule' || inputs.job_type == 'all' || inputs.job_type == 'skillhub'
+    if: github.event.schedule == '0 1 * * *' || inputs.job_type == 'all' || inputs.job_type == 'skillhub'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -301,7 +302,7 @@ jobs:
   # 4. Obsidian Vault Organize (02:00 KST)
   # ============================================================
   obsidian-organize:
-    if: github.event_name == 'schedule' || inputs.job_type == 'all' || inputs.job_type == 'obsidian'
+    if: github.event.schedule == '0 17 * * *' || inputs.job_type == 'all' || inputs.job_type == 'obsidian'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -372,7 +373,7 @@ jobs:
   # 5. Technical Signal Snapshot (09:30 KST)
   # ============================================================
   technical-signal-snapshot:
-    if: github.event_name == 'schedule' || inputs.job_type == 'all' || inputs.job_type == 'technical'
+    if: github.event.schedule == '30 0 * * *' || inputs.job_type == 'all' || inputs.job_type == 'technical'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
