@@ -1,0 +1,42 @@
+{
+  "005930.KS": {
+    "rows": 245,
+    "latest_close": 182400.0
+  },
+  "252670.KS": {
+    "rows": 245,
+    "latest_close": 106.0
+  },
+  "453830.KS": {
+    "rows": 0,
+    "latest_close": 0
+  },
+  "225460.KS": {
+    "rows": 0,
+    "latest_close": 0
+  },
+  "011790.KS": {
+    "rows": 245,
+    "latest_close": 72900.0
+  },
+  "NVDA": {
+    "rows": 251,
+    "latest_close": 129.86000061035156
+  },
+  "QQQ": {
+    "rows": 251,
+    "latest_close": 649.72998046875
+  },
+  "TQQQ": {
+    "rows": 251,
+    "latest_close": 48.189998626708984
+  },
+  "AAPL": {
+    "rows": 251,
+    "latest_close": 354.04998779296875
+  },
+  "NVDY": {
+    "rows": 251,
+    "latest_close": 7.139999866485596
+  }
+}
