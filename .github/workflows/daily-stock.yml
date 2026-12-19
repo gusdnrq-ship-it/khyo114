@@ -10,6 +10,8 @@ on:
     - cron: '0 1 * * *'
     # 02:00 KST = 17:00 UTC (previous day) - Obsidian organize
     - cron: '0 17 * * *'
+    # 11:00 KST = 02:00 UTC - Technical signal snapshot
+  - cron: '0 2 * * *'
   workflow_dispatch:
     inputs:
       job_type:
@@ -103,8 +105,8 @@ jobs:
           " --skill stock-analysis,technical-trading,hermes-stock-pipeline --provider google --model gemini-2.5-flash
           rc=$?
           if [ $rc -ne 0 ]; then
-            echo "First attempt failed (rc=$rc). Retrying after 90s backoff..."
-            sleep 90
+            echo "First attempt failed (rc=$rc). Retrying after 180s backoff..."
+            sleep 180
             hermes chat -q "
             stock-analysis 스킬로 10종목 분석 후 기술적 분석 5종목 백테스트 수행 (리트라이)
             대상 10종목: 국내 삼성전자(005930), KODEX 200(252670), TIGER K방산&우주(453830), 토박스코리아(225460), SKC(011790) / 해외 NVDA, QQQ, TQQQ, AAPL, NVDY
@@ -219,8 +221,8 @@ jobs:
           run_hermes --provider google --model gemini-2.5-flash
           rc=$?
           if [ $rc -ne 0 ]; then
-            echo "First attempt failed (rc=$rc). Retrying after 90s backoff..."
-            sleep 90
+            echo "First attempt failed (rc=$rc). Retrying after 180s backoff..."
+            sleep 180
             run_hermes --provider google --model gemini-2.5-flash
             rc=$?
           fi
@@ -314,8 +316,8 @@ jobs:
           run_hermes --provider google --model gemini-2.5-flash
           rc=$?
           if [ $rc -ne 0 ]; then
-            echo "First attempt failed (rc=$rc). Retrying after 90s backoff..."
-            sleep 90
+            echo "First attempt failed (rc=$rc). Retrying after 180s backoff..."
+            sleep 180
             run_hermes --provider google --model gemini-2.5-flash
             rc=$?
           fi
@@ -411,8 +413,8 @@ jobs:
           run_hermes --provider google --model gemini-2.5-flash
           rc=$?
           if [ $rc -ne 0 ]; then
-            echo "First attempt failed (rc=$rc). Retrying after 90s backoff..."
-            sleep 90
+            echo "First attempt failed (rc=$rc). Retrying after 180s backoff..."
+            sleep 180
             run_hermes --provider google --model gemini-2.5-flash
             rc=$?
           fi
@@ -451,7 +453,7 @@ jobs:
   # 5. Technical Signal Snapshot (09:30 KST)
   # ============================================================
   technical-signal-snapshot:
-    if: github.event.schedule == '30 0 * * *' || inputs.job_type == 'all' || inputs.job_type == 'technical'
+    if: github.event.schedule == '0 2 * * *' || inputs.job_type == 'all' || inputs.job_type == 'technical'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -512,8 +514,8 @@ jobs:
           run_hermes --provider google --model gemini-2.5-flash
           rc=$?
           if [ $rc -ne 0 ]; then
-            echo "First attempt failed (rc=$rc). Retrying after 90s backoff..."
-            sleep 90
+            echo "First attempt failed (rc=$rc). Retrying after 180s backoff..."
+            sleep 180
             run_hermes --provider google --model gemini-2.5-flash
             rc=$?
           fi
