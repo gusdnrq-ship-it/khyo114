@@ -11,7 +11,7 @@ on:
     # 02:00 KST = 17:00 UTC (previous day) - Obsidian organize
     - cron: '0 17 * * *'
     # 11:00 KST = 02:00 UTC - Technical signal snapshot
-  - cron: '0 2 * * *'
+    - cron: '0 2 * * *'
   workflow_dispatch:
     inputs:
       job_type:
