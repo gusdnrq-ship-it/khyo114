@@ -4,6 +4,7 @@ date: "1797895674.3030908"
 tags: ['주식분석', 'YieldMax NVDA Option Income Strategy ETF']
 ---
 
+
 # 📈 YieldMax NVDA Option Income Strategy ETF (NVDY) 투자 분석 리포트 (20261214)
 
 - 현재가: 7.02
