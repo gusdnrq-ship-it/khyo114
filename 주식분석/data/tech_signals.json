@@ -1,0 +1,29 @@
+{
+  "삼성전자": {
+    "symbol": "005930.KS",
+    "close": 183700.0,
+    "ma20": 183715.0,
+    "lower_band_2sigma": 168354.8636245078,
+    "upper_band_1sigma": 191395.0681877461,
+    "phase": "PHASE_2_REBOUND",
+    "signal": "HOLD/WATCH"
+  },
+  "NVDA": {
+    "symbol": "NVDA",
+    "close": 141.8300018310547,
+    "ma20": 137.5423225402832,
+    "lower_band_2sigma": 115.65652024931694,
+    "upper_band_1sigma": 148.48522368576633,
+    "phase": "PHASE_2_REBOUND",
+    "signal": "HOLD/WATCH"
+  },
+  "SKC": {
+    "symbol": "011790.KS",
+    "close": 66100.0,
+    "ma20": 69960.0,
+    "lower_band_2sigma": 64396.43431261045,
+    "upper_band_1sigma": 72741.78284369477,
+    "phase": "PHASE_2_REBOUND",
+    "signal": "HOLD/WATCH"
+  }
+}
