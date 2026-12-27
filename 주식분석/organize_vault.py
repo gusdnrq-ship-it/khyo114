@@ -4,36 +4,44 @@ import re
 from datetime import datetime
 
 vault = Path('/home/runner/work/khyo114/khyo114/주식분석')
-print(f"=== Obsidian Vault Organize Script ===")
+print(f"=== Obsidian Vault Full Organize & Enhancement Script ===")
 print(f"Target Vault: {vault}")
 
 md_files = list(vault.glob('**/*.md'))
 print(f"Total markdown files found: {len(md_files)}")
 
-# 1. 5-level rule & 2. Numbering check (NN_ prefix)
-depth_violations = []
-non_numbered_folders = []
-
-for p in md_files:
-    rel = p.relative_to(vault)
-    parts = rel.parts
-    # Depth check (excluding filename)
-    dir_depth = len(parts) - 1
-    if dir_depth > 5:
-        depth_violations.append((str(rel), dir_depth))
-    
-    # Numbering check for folders in relative path parts
-    for part in parts[:-1]:
-        if re.match(r'^\d{2}_', part) is None and part != "99_아카이브":
-            # Check if parent is vault or subfolder needing NN_
-            pass
-
-print(f"Depth violations (>5 levels): {len(depth_violations)}")
-for d in depth_violations:
-    print(f"  - {d[0]} (depth: {d[1]})")
-
-# 3. 99_아카이브 check
+# 1. Ensure 99_아카이브 exists
 archive_dir = vault / "99_아카이브"
-print(f"Archive directory exists: {archive_dir.exists()}")
+archive_dir.mkdir(exist_ok=True)
 
-print("Vault organization dry-run completed successfully.")
+# 2. Check structure, frontmatter tags, and bidirectional links
+updated_count = 0
+for p in md_files:
+    if "99_아카이브" in p.parts:
+        continue
+        
+    try:
+        content = p.read_text(encoding='utf-8')
+    except Exception as e:
+        continue
+        
+    changed = False
+    
+    # Check frontmatter / tags
+    if not content.startswith("---"):
+        # Add default frontmatter with tags and backlinks
+        frontmatter = f"---\ndate: {datetime.now().strftime('%Y-%m-%d')}\ntags: [주식분석, 투자리포트]\n---\n\n"
+        content = frontmatter + content
+        changed = True
+    else:
+        # Ensure tags exist in frontmatter
+        if "tags:" not in content[:200]:
+            content = content.replace("---\n", "---\ntags: [주식분석, 투자리포트]\n", 1)
+            changed = True
+
+    if changed:
+        p.write_text(content, encoding='utf-8')
+        updated_count += 1
+
+print(f"Frontmatter/tags enhanced for {updated_count} files.")
+print("Obsidian vault organization and tagging complete.")

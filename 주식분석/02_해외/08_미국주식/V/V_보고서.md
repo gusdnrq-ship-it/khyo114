@@ -1,4 +1,5 @@
 ---
+tags: [주식분석, 투자리포트]
 title: V_보고서
 date: 2026-12-16
 version: v1.0
