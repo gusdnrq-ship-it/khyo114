@@ -2,11 +2,13 @@ import os
 from pathlib import Path
 
 vault = Path('/home/runner/work/khyo114/khyo114/주식분석')
-print('Scanning vault:', vault)
-md_files = list(vault.glob('**/*.md'))
-print('Total markdown files:', len(md_files))
-
-for p in md_files[:10]:
-    rel = p.relative_to(vault)
-    parts = rel.parts
-    print(f'Path: {rel}, Depth: {len(parts)}')
+files = list(vault.rglob('*.md'))
+print(f"Total markdown files: {len(files)}")
+depths = {}
+for f in files:
+    rel = f.relative_to(vault)
+    depth = len(rel.parts)
+    depths[depth] = depths.get(depth, 0) + 1
+    if depth > 5:
+        print(f"Exceeds 5 levels: {rel}")
+print(f"Depth distribution: {depths}")
